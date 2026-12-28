@@ -13,6 +13,11 @@ Excel, Chrome, 카카오톡, 한글의 실행 기록을 조사했습니다. Chro
 
 Process Monitor · WinPrefetchView · DB Browser for SQLite · ChromeCacheView · HxD
 
+### [Hacking Festival](https://github.com/dscd3152/Hacking-Festival) · 협력사 계정 복구와 견적서 노출 분석
+
+**제9회 Hacking Festival · 개인 창작 시나리오**<br>
+가상 감사기록에서 계정 복구 승인과 새 세션을 연결해 비공개 견적서 3건의 다운로드를 확인했습니다. 제3자 전달 여부는 추가 조사 항목으로 남겼습니다. 담당자의 위임 여부를 독립적으로 확인하는 절차와 배포 전 검증 기준 4가지를 제안했습니다.
+
 ### [LeanDash](https://github.com/dscd3152/LeanDash-Portfolio) · 사내 업무 관리 서비스
 
 **6인 팀 · 백엔드 개발**<br>
