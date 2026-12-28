@@ -2,9 +2,16 @@
 
 백석대학교 정보보호학 전공 · **2027년 2월 졸업 예정** · [dscd3152@gmail.com](mailto:dscd3152@gmail.com)
 
-보안관제와 시스템·서버·네트워크 운영 직무를 준비하고 있습니다. 사내 업무 서비스에서 문의 접근 권한을 구현했고, Android 앱에서는 사진 검증 요청이 중복되거나 응답 순서가 바뀌는 상황을 다뤘습니다.
+보안관제와 시스템·서버·네트워크 운영 직무를 준비하고 있습니다. Windows에서 응용 프로그램의 사용 흔적을 조사했고, 사내 업무 서비스의 접근 권한과 Android 앱의 중복 요청 처리 로직을 구현했습니다.
 
-## 주요 프로젝트
+## 주요 실습과 프로젝트
+
+### [Windows 응용 프로그램 사용 흔적 분석](https://github.com/dscd3152/Windows-Forensics) · 디지털 포렌식
+
+**개인 실습 · Windows 11**<br>
+Excel, Chrome, 카카오톡, 한글의 실행 기록을 조사했습니다. Chrome의 방문·다운로드 기록과 한글의 최근 문서 목록을 확인하고, 실행 시각만으로는 어떤 파일을 열거나 편집했는지 판단하기 어려운 이유를 사례별로 정리했습니다.
+
+Process Monitor · WinPrefetchView · DB Browser for SQLite · ChromeCacheView · HxD
 
 ### [LeanDash](https://github.com/dscd3152/LeanDash-Portfolio) · 사내 업무 관리 서비스
 
