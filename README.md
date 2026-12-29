@@ -1,6 +1,6 @@
 # 김두현
 
-백석대학교 정보보호학 전공 · **2027년 2월 졸업 예정** · [이메일](mailto:dscd3152@gmail.com) · [보안 분석 포트폴리오](https://boggy-step-812.notion.site/445d9a7c095e816aa34dd7cbef95a5aa)
+백석대학교 정보보호학 전공 · **2027년 2월 졸업 예정** · [이메일](mailto:dscd3152@gmail.com) · [IT 포트폴리오](https://boggy-step-812.notion.site/445d9a7c095e816aa34dd7cbef95a5aa)
 
 Android 앱과 백엔드를 개발하며 **같은 요청이 두 번 들어오면 어떻게 처리할지**, **누가 어떤 데이터에 접근할 수 있는지**를 다뤘습니다. Windows 실습과 가상 사고 분석에서는 기록을 대조해 사용자의 행동을 어디까지 확인할 수 있는지 조사했습니다.
 
